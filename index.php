@@ -6,7 +6,7 @@
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 	<title>Creote - Just another Html template</title>
-	<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+	<link rel="icon" href="<?= NV_IMG_DIR . 'favicon.ico'; ?>" type="image/x-icon">
 	<link rel='stylesheet'
 		href='https://fonts.googleapis.com/css?family=Spartan%3A400%2C500%2C600%2C700%2C800%2C900%7CInter%3A300%2C400%2C500%2C600%2C700%2C800%2C900&amp;subset=latin%2Clatin-ext'
 		type='text/css' media='all' />
@@ -17,14 +17,6 @@
 	<div id="page" class="page_wapper hfeed site">
 		<!---============== wrapper_full =================-->
 		<div id="wrapper_full" class="content_all_warpper">
-			<!----mini cart----->
-			<div class="mini_cart_togglers fixed_cart">
-				<div class="mini-cart-count">
-					0
-				</div>
-				<i class="icon-shopping-cart"></i>
-			</div>
-			<!----mini cart----->
 
 			<!----preloader----->
 			<!-- <div class="preloader-wrap">
@@ -49,6 +41,8 @@
 												<span>61W Business Str Hobert, LA </span>
 											</div>
 										</div>
+									</div>
+									<div class="right_side common_css">
 										<div class="contntent email">
 											<i class="icon-email"></i>
 											<div class="text">
@@ -56,31 +50,11 @@
 												<a href="mailto:sendmail@creote.com">sendmail@creote.com</a>
 											</div>
 										</div>
-									</div>
-									<div class="right_side common_css">
 										<div class="contntent phone">
 											<i class="icon-phone-call"></i>
 											<div class="text">
 												<small>Phone</small>
 												<a href="tel:+9806071234">+9806071234</a>
-											</div>
-										</div>
-										<div class="contntent media">
-											<i class="icon-share"></i>
-											<div class="text">
-												<small>Share</small>
-												<a href="#" target=_blank rel=nofollow>
-													<small>Fb</small>
-												</a>
-												<a href="#" target=_blank rel=nofollow>
-													<small>Tw</small>
-												</a>
-												<a href="#" target=_blank rel=nofollow>
-													<small>Sk</small>
-												</a>
-												<a href="#" target=_blank rel=nofollow>
-													<small>Te</small>
-												</a>
 											</div>
 										</div>
 									</div>
@@ -96,8 +70,8 @@
 							<div class="col-lg-2 col-md-9 col-sm-9 col-xs-9 logo_column">
 								<div class="header_logo_box">
 									<a href="index-2.html" class="logo navbar-brand">
-										<img src="assets/images/logo-default.png" alt="Creote Elementor" class="logo_default">
-										<img src="assets/images/logo-default.png" alt="Creote Elementor" class="logo__sticky">
+										<img src="<?= NV_IMG_DIR . 'logo-default.png'; ?>" alt="Creote Elementor" class="logo_default">
+										<img src="<?= NV_IMG_DIR . 'logo-default.png'; ?>" alt="Creote Elementor" class="logo__sticky">
 									</a>
 								</div>
 							</div>
@@ -517,14 +491,8 @@
 									</div>
 									<div class="header_right_content">
 										<ul>
-											<li>
-												<button type="button" class="search-toggler"><i class="icon-search"></i></button>
-											</li>
 											<li class="header-button">
 												<a href="#" target="_blank" rel="" class="theme-btn one"> Get In Touch </a>
-											</li>
-											<li>
-												<button type="button" class="contact-toggler"><i class="icon-bar"></i></button>
 											</li>
 										</ul>
 									</div>
@@ -550,7 +518,7 @@
 								<div class="about_company_inner">
 									<div class="footer_logo">
 										<a href="#" target="_blank" rel="nofollow">
-											<img src="assets/images/logo-white.png" class="img-fluid" alt="logo" />
+											<img src="<?= NV_IMG_DIR . 'logo-white.png'; ?>" class="img-fluid" alt="logo" />
 										</a>
 										<!--===============spacing==============-->
 										<div class="pd_bottom_30"></div>
@@ -563,7 +531,7 @@
 										</p>
 										<div class="consulting">
 											<div class="image">
-												<img src="assets/images/authour-image.png" alt="need help" />
+												<img src="<?= NV_IMG_DIR . 'authour-image.png'; ?>" alt="need help" />
 											</div>
 											<div class="help_con">
 												<h6>Need Help?</h6>
@@ -770,37 +738,6 @@
 			</nav>
 		</div>
 		<!---==============mobile menu end =================-->
-
-		<!---==============floating menu=================-->
-		<div class="floating_menu_box">
-			<ul class="float_menu_box">
-				<i class="close fa fa-times"></i>
-				<li class="floating_menu_text active">
-					<a href="#home"> Home </a>
-				</li>
-
-				<li class="floating_menu_text ">
-					<a href="#about">About </a>
-				</li>
-
-				<li class="floating_menu_text ">
-					<a href="#service"> Service </a>
-				</li>
-
-				<li class="floating_menu_text ">
-					<a href="#process"> Process </a>
-				</li>
-
-				<li class="floating_menu_text ">
-					<a href="#projects"> Projects </a>
-				</li>
-
-				<li class="floating_menu_text">
-					<a href="#blog"> Blog </a>
-				</li>
-			</ul>
-		</div>
-		<!---==============floating menu=================-->
 	</div>
 	<!-- Back to top with progress indicator-->
 	<div class="prgoress_indicator">
